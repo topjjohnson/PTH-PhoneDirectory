@@ -41,7 +41,6 @@
     <Unit Name="Front Counter" Phone1="4602" Phone2="" Phone3="" default_photo="Resource:"/>
   </Menu>
   <Menu Name="COUNCIL">
-    <Unit Name="Marissa Skaggs" Phone1="4624" Phone2="" Phone3="" default_photo="Resource:"/>
     <Unit Name="Shane Davis" Phone1="4625" Phone2="" Phone3="" default_photo="Resource:"/>
     <Unit Name="Brian Williams" Phone1="4626" Phone2="" Phone3="" default_photo="Resource:"/>
     <Unit Name="Jerry Burmeister" Phone1="4627" Phone2="" Phone3="" default_photo="Resource:"/>
@@ -65,6 +64,7 @@
     <Unit Name="Dustin Jones" Phone1="4681" Phone2="" Phone3="" default_photo="Resource:"/>
     <Unit Name="Ryan Brashears" Phone1="4682" Phone2="" Phone3="" default_photo="Resource:"/>
     <Unit Name="Zane Rayburn" Phone1="4683" Phone2="" Phone3="" default_photo="Resource:"/>
+    <Unit Name="Matt Fedor" Phone1="4624" Phone2="" Phone3="" default_photo="Resource:"/>
   </Menu>
 </YealinkIPPhoneBook>
 
